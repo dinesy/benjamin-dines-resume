@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=https://json.schemastore.org/any.json
+resume:
+  personal:
+    name: Benjamin Dines
+    contact:
+      email: benjamin@dines.family
+      phone: 310-463-2490
+      address: "8180 Manitoba St. #348 Playa del Rey, CA 90293"
+      urls:
+        linkedin: https://www.linkedin.com/in/benjamin-dines
+        github: https://github.com/dinesy
+    tagline: Software Engineer / Digital Workflow Expert
+    summary: |
+      Consummate technical problem solver and novel solution finder. Seasoned digital workflow expert with a specialty in simplification of complicated tasks and data-driven analysis of production workflows. Adept communicator, fluent in both “Management” and “Developer/Engineer”, bridging the gap between both groups to effectively translate feature requests, design specifications, and real-world usage back and forth, and explain technical concepts to non-technical people. Consistent record of expanding the official descriptions of jobs I’ve held through self-initiated tasks and projects.
+  skills:
+    - languages:
+        - Python
+        - Swift
+        - git
+        - Bash/Csh
+        - Javascript
+        - HTML/CSS
+        - C
+        - CMake
+        - SQL
+    - frameworks:
+        - Pandas
+        - Numpy
+        - Matplotlib
+        - Jupyter
+        - SciPy
+        - Jinja
+        - PyQt
+        - Cython
+    - technologies:
+        - Unix/Linux
+        - Docker
+        - macOS/iOS Platform Development
+        - ffmpeg
+        - Media Compression Codecs
+        - HDR Video
+    - methodologies:
+        - Object Oriented Programming
+        - Python Code Optimization
+        - GUIs
+        - Troubleshooting
+        - Data Analysys
+        - Digital Imaging
+        - Visual Effects Production
+        - Color Science
+        - Video Editing
+        - Workflow Automation
+  education:
+    - degree: B.S. Computer Science
+      school: Georgia Institute of Technology
+      location: Atlanta, GA
+      year: 2004
+  experience:
+    - company: Sony Pictures Imageworks
+      location: Culver City, CA
+      start_date: 2005
+      end_date: 2024
+      positions:
+        - title: Technical Business Relationship Manager
+          start_date: 2019
+          end_date: 2024
+          details:
+            - Responsibilities (Software):
+                - Facilitated clear and effective communication and provided well informed technical feedback and problem solving by utilizing extensive hands-on experience with the studio’s digital infrastructure and the digital production teams.
+                - Provided guidance as a consultant to the internal application development team for multiple in-house projects, including interpretation of requests and feedback from Production into “Developer Speak”.
+                - Ported legacy Python and C++ frameworks to Imageworks’ new open source package management and build automation system (SPK), including Python 2 to 3 conversion and rewriting Makefiles as CMake scripts.
+                - Identified and solved performance bottlenecks and rare, corner-case bugs for in-house software applications.
+                - Built solutions for emergent technical production issues by leveraging existing toolsets and experimenting with new and innovative approaches.
+                - Represented Imageworks’ interests in open source “OpenCue” (opencue.io) project as a founding member of its technical steering committee within the Academy Software Foundation (aswf.io).
+            - Responsibilities (Hardware):
+                - "Co-developed and maintained the constantly evolving media playback and review systems, including defining standards, and implementing workflows and automation, with regard to production requirements, including:"
+                - - Hardware performance, color accuracy, media synchronization, configurability, and troubleshooting
+                  - Usability, functionality, and ease of communication for permanent in-studio screening room installations
+                  - Data security, remote control, and monitoring for semi-permanent and mobile client-side setups
+                - Project Managed the studio’s monthly “down days” (planned downtime for data center and critical servers)
+                - - Partnered with both Engineering Leadership and Digital Production Management department to ensure that scheduling and the scope of work would not interfere with production deliveries and work schedules, heavily relying on my own first-hand production experience to foresee and prevent potential conflicts.
+                  - Scheduled tasks with an eye towards minimizing individual blockers and avoiding “hurry-up-and-wait” time.
+                - Conducted technical onboarding of “MVP” personnel (i.e. Directors, Production Designers, etc.) for Imageworks’ various “work from home” setups, including automating complex workflows for non-technical users.
+            - Other Accomplishments:
+                - Developed and utilized a set of scripts and plugins for conducting function level and line level performance profiling of in-house video playback and review application (“Itview”) to streamline identification of performance bottlenecks.
+                - Designed and developed a framework for easily automating and self-documenting complex series of linux commands into single word shortcuts for use by non-technical client-side personnel.
+                - Represented the OpenCue project as a presenter for multiple SIGGRAPH “Birds of a Feather” sessions as well as to the judging committee for the Academy’s Scientific and Technical Achievement awards (AKA, the Sci-Tech Oscars).
+                - Co-designed this role with CTO and department heads to harness my unique combination of skills and knowledge.
+        - title: Software Engineer (Infrastructure Applications) - Interim
+          start_date: 2018
+          end_date: 2019
+          details:
+            Responsibilities:
+              - Contributed to the development of our in-house video playback and review application (“Itview”), including fulfilling feature requests, solving bug reports, and Dockerization of the application and the CI/CD pipeline.
+              - Participated in the transition of our in-house render queuing software (OpenCue) to open source licensing and release by providing relevant usage data and analytics, and improving lower level hardware optimization at scale.
+        - title: Digital Resource Manager
+          start_date: 2010
+          end_date: 2018
+          details:
+            Accomplishments:
+              - "Academy Award, Golden Globe - Best Animated Feature for 2019: Digital Resource Manager on the Imageworks Production team for Spiderman: Into the Spider-verse."
+              - Project managed the team that unified the color management workflow to ensure accurate color reproduction throughout the editorial and review pipeline.
+              - "Developed numerous tools and plugins in Python, JavaScript, and csh, specializing in simplifying routine tasks, enabling more effective communication, and providing missing functionality to existing applications. Examples of these tools, now considered essential for production, include:"
+              - - Integration of the aforementioned Itview software with our in-house production tracking system.
+                - An automated toolset for capturing and presenting performance reference sessions given by the film’s director; by synchronizing in-person video recordings with a real-time screen captures of hand-drawn annotations.
+              - Created a data analysis workflow for productions by combining usage statistics from the render-farm and network storage, along with our production tracking system, including bidding and billed artist hours.
+              - - The resulting correlated analysis was a critical component of the digital resource management projections that I provided throughout the run of production.
+                - The insights also empowered producers and production management to adopt a more data-driven approach to projecting and allocating expenditures, revealing previously hidden “efficiency sinks” across the entire pipeline.
+                - The workflow consisted of a combination of custom made Python tools and the popular data science suite of iPython, Jupyter Notebooks, Pandas, MatPlotLib, etc.
+              - Operated remote-site media review playback systems, single-handedly, on premises in London and NYC for the film’s directors during scoring and press events.
+              - Project Managed the configuration and deployment of our macOS production laptops, which included various internal and 3rd party compiled code libraries required to run our in-house software, and formulating the default desktop configuration requirements.
+              - Co-managed the design and implementation of Imageworks’ cross-site room-to-room audio communication system.
+        - title: Technical Project Manager (Infrastructure Software) - Interim
+          start_date: 2014
+          end_date: 2015
+          details:
+            Accomplishments:
+              - "Academy Award - Technical Achievement (Sci-Tech) for in 2016: I was a contributor on the Imageworks team that submitted and won for our collaborative playback software “Itview”."
+        - title: Resource Specialist
+          start_date: 2007
+          end_date: 2010
+          details:
+            Accomplishments:
+              - Developed the reporting system for Imageworks’ internal render-farm software (Cue3/OpenCue), providing detailed daily usage breakdowns to supervisors, producers, accountants, and executives.
+        - title: Sr. Production Services Technician
+          start_date: 2005
+          end_date: 2007
+          details: ""
+    - company: HiDine
+      start_date: 2014
+      end_date: 2016
+      location: Los Angeles, CA
+      positions:
+        - title: Software Engineer
+          details:
+            Responsibilities:
+              - Part of 4 person full stack development team maintaining web-based dating website using Ruby on Rails.
+              - Part of 3 person full stack development team porting all website functionality to iOS app using Swift and UIKit.
