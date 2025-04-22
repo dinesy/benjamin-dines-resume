@@ -73,7 +73,8 @@ resume:
                 - Built solutions for emergent technical production issues by leveraging existing toolsets and experimenting with new and innovative approaches.
                 - Represented Imageworks’ interests in open source “OpenCue” (opencue.io) project as a founding member of its technical steering committee within the Academy Software Foundation (aswf.io).
             - Responsibilities (Hardware):
-                - "Co-developed and maintained the constantly evolving media playback and review systems, including defining standards, and implementing workflows and automation, with regard to production requirements, including:"
+                - |
+                  Co-developed and maintained the constantly evolving media playback and review systems, including defining standards, and implementing workflows and automation, with regard to production requirements, including:
                 - - Hardware performance, color accuracy, media synchronization, configurability, and troubleshooting
                   - Usability, functionality, and ease of communication for permanent in-studio screening room installations
                   - Data security, remote control, and monitoring for semi-permanent and mobile client-side setups
@@ -98,9 +99,11 @@ resume:
           end_date: 2018
           details:
             Accomplishments:
-              - "Academy Award, Golden Globe - Best Animated Feature for 2019: Digital Resource Manager on the Imageworks Production team for Spiderman: Into the Spider-verse."
+              - |
+                Academy Award, Golden Globe - Best Animated Feature for 2019: Digital Resource Manager on the Imageworks Production team for Spiderman: Into the Spider-verse.
               - Project managed the team that unified the color management workflow to ensure accurate color reproduction throughout the editorial and review pipeline.
-              - "Developed numerous tools and plugins in Python, JavaScript, and csh, specializing in simplifying routine tasks, enabling more effective communication, and providing missing functionality to existing applications. Examples of these tools, now considered essential for production, include:"
+              - |
+                Developed numerous tools and plugins in Python, JavaScript, and csh, specializing in simplifying routine tasks, enabling more effective communication, and providing missing functionality to existing applications. Examples of these tools, now considered essential for production, include:
               - - Integration of the aforementioned Itview software with our in-house production tracking system.
                 - An automated toolset for capturing and presenting performance reference sessions given by the film’s director; by synchronizing in-person video recordings with a real-time screen captures of hand-drawn annotations.
               - Created a data analysis workflow for productions by combining usage statistics from the render-farm and network storage, along with our production tracking system, including bidding and billed artist hours.
@@ -115,7 +118,8 @@ resume:
           end_date: 2015
           details:
             Accomplishments:
-              - "Academy Award - Technical Achievement (Sci-Tech) for in 2016: I was a contributor on the Imageworks team that submitted and won for our collaborative playback software “Itview”."
+              - |
+                Academy Award - Technical Achievement (Sci-Tech) for in 2016: I was a contributor on the Imageworks team that submitted and won for our collaborative playback software “Itview”.
         - title: Resource Specialist
           start_date: 2007
           end_date: 2010
