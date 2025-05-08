@@ -9,9 +9,9 @@ resume:
       urls:
         linkedin: https://www.linkedin.com/in/benjamin-dines
         github: https://github.com/dinesy
-    tagline: Software Engineer / Digital Workflow Expert
+    tagline: Systems Engineer
     summary: |
-      Consummate technical problem solver and novel solution finder. Seasoned digital workflow expert with a specialty in simplification of complicated tasks and data-driven analysis of production workflows. Adept communicator, fluent in both “Management” and “Developer/Engineer”, bridging the gap between both groups to effectively translate feature requests, design specifications, and real-world usage back and forth, and explain technical concepts to non-technical people. Consistent record of expanding the official descriptions of jobs I’ve held through self-initiated tasks and projects.
+      Seasoned digital production technologist with deep understanding of the inner workings of VFX/Animation/Post Production studio digital infrastructure. Consistent provider of novel solutions to complex problems, simplification of complicated tasks, and data-driven analysis of VFX production workflows. Adept communicator, especially when collaborating with non-technical stakeholders. Fluent in both “Production” and “Developer/Engineer”, with an innate ability to bridge both groups in order to define and document requirements, translate design specifications, and interpret real-world user stories; and therefore eﬀectively evaluate trade-oﬀs with regard to the technical components. Consistent record of expanding the oﬃcial descriptions of jobs I’ve held through self-initiated tasks and projects.
   skills:
     - languages:
         - Python
@@ -70,7 +70,7 @@ resume:
                 - Provided guidance as a consultant to the internal application development team for multiple in-house projects, including interpretation of requests and feedback from Production into “Developer Speak”.
                 - Ported legacy Python and C++ frameworks to Imageworks’ new open source package management and build automation system (SPK), including Python 2 to 3 conversion and rewriting Makefiles as CMake scripts.
                 - Identified and solved performance bottlenecks and rare, corner-case bugs for in-house software applications.
-                - Built solutions for emergent technical production issues by leveraging existing toolsets and experimenting with new and innovative approaches.
+                - Developed solutions for complex emergent technical production issues by leveraging existing toolsets, while also learning new technologies and experimenting with innovative approaches.
                 - Represented Imageworks’ interests in open source “OpenCue” (opencue.io) project as a founding member of its technical steering committee within the Academy Software Foundation (aswf.io).
             - Responsibilities (Hardware):
                 - |
@@ -79,7 +79,7 @@ resume:
                   - Usability, functionality, and ease of communication for permanent in-studio screening room installations
                   - Data security, remote control, and monitoring for semi-permanent and mobile client-side setups
                 - Project Managed the studio’s monthly “down days” (planned downtime for data center and critical servers)
-                - - Partnered with both Engineering Leadership and Digital Production Management department to ensure that scheduling and the scope of work would not interfere with production deliveries and work schedules, heavily relying on my own first-hand production experience to foresee and prevent potential conflicts.
+                - - Partnered with both Engineering Leadership and Digital Production Management department to ensure that scheduling and the scope of work would not interfere with production deliveries and work schedules, leveraging my own first-hand production experience to foresee and prevent potential conflicts.
                   - Scheduled tasks with an eye towards minimizing individual blockers and avoiding “hurry-up-and-wait” time.
                 - Conducted technical onboarding of “MVP” personnel (i.e. Directors, Production Designers, etc.) for Imageworks’ various “work from home” setups, including automating complex workflows for non-technical users.
             - Other Accomplishments:
@@ -106,7 +106,7 @@ resume:
                 Developed numerous tools and plugins in Python, JavaScript, and csh, specializing in simplifying routine tasks, enabling more effective communication, and providing missing functionality to existing applications. Examples of these tools, now considered essential for production, include:
               - - Integration of the aforementioned Itview software with our in-house production tracking system.
                 - An automated toolset for capturing and presenting performance reference sessions given by the film’s director; by synchronizing in-person video recordings with a real-time screen captures of hand-drawn annotations.
-              - Created a data analysis workflow for productions by combining usage statistics from the render-farm and network storage, along with our production tracking system, including bidding and billed artist hours.
+              - Created a data analysis workflow for productions by combining usage statistics from the render farm and network storage, along with our production tracking system, including bidding and billed artist hours.
               - - The resulting correlated analysis was a critical component of the digital resource management projections that I provided throughout the run of production.
                 - The insights also empowered producers and production management to adopt a more data-driven approach to projecting and allocating expenditures, revealing previously hidden “efficiency sinks” across the entire pipeline.
                 - The workflow consisted of a combination of custom made Python tools and the popular data science suite of iPython, Jupyter Notebooks, Pandas, MatPlotLib, etc.
@@ -125,7 +125,7 @@ resume:
           end_date: 2010
           details:
             Accomplishments:
-              - Developed the reporting system for Imageworks’ internal render-farm software (Cue3/OpenCue), providing detailed daily usage breakdowns to supervisors, producers, accountants, and executives.
+              - Developed the reporting system for Imageworks’ internal render farm software (Cue3/OpenCue), providing detailed dally usage breakdowns across all parts of the company. The development process involved thorough cross- departmental collaboration, including supervisors, producers, accountants, and executives to redefine our concept of compute resources and a billing framework.
         - title: Sr. Production Services Technician
           start_date: 2005
           end_date: 2007
