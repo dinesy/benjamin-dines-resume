@@ -105,17 +105,17 @@ resume:
               - |-
                 Academy Award, Golden Globe - Best Animated Feature for 2019: Digital Resource Manager on the Imageworks Production team for Spiderman: Into the Spider-verse.
               - Project managed the team that unified the color management workflow to ensure accurate color reproduction throughout the editorial and review pipeline.
-              - |-
-                Developed and maintained numerous tools and plugins in Python, JavaScript, and csh, specializing in simplifying routine tasks, enabling more effective communication, and providing missing functionality to existing applications. Examples of these tools, now considered essential for production, include:
-              - - Integration of the aforementioned Itview software with our in-house production tracking system.
-                - An automated toolset for capturing and presenting performance reference sessions given by the film’s director; by synchronizing in-person video recordings with a real-time screen captures of hand-drawn annotations.
+              - Project Managed the configuration and deployment of our macOS production laptops, which included various internal and 3rd party compiled code libraries required to run our in-house software, and formulating the default desktop configuration requirements.
+              - Co-managed the design and implementation of Imageworks’ cross-site room-to-room audio communication system, working closely with engineers in the Systems and Software Engineering teams.
               - Created a data analysis workflow for productions by combining usage statistics from the render farm and network storage, along with our production tracking system, including bidding and billed artist hours.
               - - The resulting correlated analysis was a critical component of the digital resource management projections that I provided throughout the run of production.
                 - The insights also empowered producers and production management to adopt a more data-driven approach to projecting and allocating expenditures, revealing previously hidden “efficiency sinks” across the entire pipeline.
-                - The workflow consisted of a combination of custom made Python tools and the popular data science suite of iPython, Jupyter Notebooks, Pandas, MatPlotLib, etc.
+                - The workflow consisted of a combination of custom made Python tools and the popular data science suite of iPython, Jupyter Notebooks, Pandas, MatPlotLib, etc. to create dashboards and visualizations.
+              - |-
+                Developed numerous tools and plugins in Python, JavaScript, and csh, specializing in simplifying routine tasks, enabling more effective communication, and providing missing functionality to existing applications. Examples of these tools, now considered essential for production, include:
+              - - Integration of the aforementioned Itview software with our in-house production tracking system.
+                - An automated toolset for capturing and presenting performance reference sessions given by the film’s director; by synchronizing in-person video recordings with a real-time screen captures of hand-drawn annotations.
               - Operated remote-site media review playback systems, single-handedly, on premises in London and NYC for the film’s directors during scoring and press events.
-              - Project Managed the configuration and deployment of our macOS production laptops, which included various internal and 3rd party compiled code libraries required to run our in-house software, and formulating the default desktop configuration requirements.
-              - Co-managed the design and implementation of Imageworks’ cross-site room-to-room audio communication system.
         - title: Technical Project Manager (Infrastructure Software) - Interim
           start_date: 2014
           end_date: 2015
