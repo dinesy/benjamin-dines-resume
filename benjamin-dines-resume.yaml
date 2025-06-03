@@ -107,6 +107,17 @@ resume:
           start_date: 2010
           end_date: 2018
           details:
+            Responsibilities (Management): |-
+              Served as an active crew member of various VFX production management teams in a hybrid role, consisting of technical project management, projecting compute and data storage needs for the run of the show, and acting as an embedded subject matter expert in the studio’s complex digital infrastructure; solving day-to-day problems, while partnering with engineering and other support teams to maximize the productivity of the artists and fellow production members.
+            Responsibilities (Software):
+              - Utilized my long-standing knowledge of the technical details and history of the Imageworks digital infrastructure, along with extensive production experience, to facilitate clear and effective communication, in addition to well informed technical feedback and problem solving.
+              - Steered the development and overall direction of multiple in-house software applications, including interpretation of requests and feedback from Production into “Developer Speak”.
+              - Solved technical production issues as they arise, and build solutions by leveraging existing toolsets or experimenting with new, innovative ideas.
+              - Identified inefficient or problematic areas of the Production Management workflow and devise novel, practical solutions to improve them.
+            Responsibilities (Hardware):
+              - Provided the sole voice for the Production Management department within the Imageworks Technical Infrastructure committee, flagging potential conflicts or shortcomings before they become “show-stoppers”.
+              - Played a significant role in the ongoing development of our in-house video playback systems, with regard to hardware performance, troubleshooting, and production workflow requirements.
+              - Provided “first line of defense” support for urgent technical issues within the Production Management team, acting as the technical consultant for day-to-day issues.
             Accomplishments:
               - |-
                 Academy Award, Golden Globe — Best Animated Feature for 2019: Digital Resource Manager on the Imageworks Production team for Spiderman: Into the Spider-verse.
@@ -126,6 +137,18 @@ resume:
           start_date: 2014
           end_date: 2015
           details:
+            Responsibilities:
+              - |-
+                Applied my nearly decades-worth of expert user knowledge of the studio’s infrastructure software to:
+              - - Manage tasks and priorities for the development team
+                - Act as the primary liaison between the team and end-users (production management) regarding feature requests, bug fixes, task priorities, product usability, workflow development, troubleshooting, and problem solving
+                - Educate team members on history, context, and use cases for the products being maintained
+              - |-
+                Also utilized my Computer Science background to:
+              - - Contribute to the planning of the studio’s future infrastructure development, including hardware and OS updates
+                - Test and code review software updates
+                - Screen candidates for both technical qualifications and aptitude, and for personality fit
+                - Coordinate the team’s recruiting efforts with our internal recruiting department and outside recruiting consultants
             Accomplishments:
               - |-
                 Academy Award — Technical Achievement (Sci-Tech) for in 2016: I was a contributor on the Imageworks team that submitted and won for our collaborative playback software “Itview”.
@@ -133,6 +156,9 @@ resume:
           start_date: 2007
           end_date: 2010
           details:
+            Responsibilities:
+              - Managed communication between Production Services, Production, and Systems Engineering departments regarding render farm and storage implementation, allocation, and troubleshooting.
+              - Collaborated with Systems Engineering and Software departments regularly on future data storage infrastructure, organization, and usage policies.
             Accomplishments:
               - Developed and maintained python based tools to track render farm processing and storage allocation usage and statistics.
               - Developed department-wide procedures and tools for handling data storage “emergency procedures”
@@ -140,7 +166,19 @@ resume:
         - title: Sr. Production Services Technician
           start_date: 2005
           end_date: 2007
-          details: ""
+          details:
+            Responsibilities:
+              - Performed technical troubleshooting across the range of facility resources.
+              - Managed communication between Production, Editorial, I/O, Systems and Software departments.
+              - Continuously managed production-wide data storage allocation, including data archiving/restoring, organization, cleanup, and load balancing.
+              - Managed production-wide render farm allocation, including prioritization and load balancing.
+              - Processed files and images from both internal and external sources.
+              - Generated playlists, media, and reports for digital artist dailies and archiving.
+            Significant Accomplishments:
+              - Created scripting tools to automate common tasks and improve workflow.
+              - Developed a custom dailies pipeline for Beowulf MoCap department.
+              - Developed data retention and archiving procedures and tools for Beowulf MoCap department.
+              - Developed data archiving and cleanup procedures and tools, as well as communications protocols and tools, used for all final shots on Beowulf.
     - company: HiDine
       start_date: 2014
       end_date: 2016
