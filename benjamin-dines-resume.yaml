@@ -92,8 +92,17 @@ resume:
           end_date: 2019
           details:
             Responsibilities:
-              - Contributed to the development of our in-house video playback and review application (“Itview”), including fulfilling feature requests, solving bug reports, and Dockerization of the application and the CI/CD pipeline.
-              - Participated in the transition of our in-house render queuing software (OpenCue) to open source licensing and release by providing relevant usage data and analytics, and improving lower level hardware optimization at scale.
+              - |-
+                Contributed to the development for our in-house video playback software (Itview):
+              - - Fulfilled feature requests
+                - Solved bug reports
+                - Incorporated Docker into our CI/CD workflow
+                - Developed a workflow for running the entire application in Docker
+              - |-
+                Participated in the transition of our in-house Render Queueing software to an Open Source Project (OpenCue):
+              - - Liaised with interested parties regarding usage data and analytics
+                - Participated in an effort to improve lower level hardware optimization at scale
+                - Represented Imageworks on the OpenCue Technical Steering Committee for the Academy Software Foundation
         - title: Digital Resource Manager
           start_date: 2010
           end_date: 2018
@@ -125,7 +134,9 @@ resume:
           end_date: 2010
           details:
             Accomplishments:
-              - Developed the reporting system for Imageworks’ internal render farm software (Cue3/OpenCue), providing detailed daily usage breakdowns across all parts of the company. The development process involved thorough cross-departmental collaboration, including supervisors, producers, accountants, and executives to redefine our concept of compute resources and a billing framework.
+              - Developed and maintained python based tools to track render farm processing and storage allocation usage and statistics.
+              - Developed department-wide procedures and tools for handling data storage “emergency procedures”
+              - Isolated bugs and provided patches for various code libraries integral to the Software department.
         - title: Sr. Production Services Technician
           start_date: 2005
           end_date: 2007
