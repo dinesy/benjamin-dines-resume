@@ -16,11 +16,11 @@ resume:
     - languages:
         - Python
         - Swift
-        - git
-        - Bash/Csh
         - Javascript
+        - Bash/Csh
         - HTML/CSS
         - C
+        - git
         - CMake
         - SQL
     - frameworks:
@@ -30,25 +30,27 @@ resume:
         - Jupyter
         - SciPy
         - Jinja
-        - PyQt
+        - PyQt/PySide
         - Cython
     - technologies:
         - Unix/Linux
-        - Docker
+        - Docker/Containerization
+        - Package Managers
+        - Automated Builds/CI/CD
         - macOS/iOS Platform Development
         - ffmpeg
         - Media Compression Codecs
         - HDR Video
     - methodologies:
         - Object Oriented Programming
-        - Python Code Optimization
-        - GUIs
+        - UI Development
         - Troubleshooting
         - Data Analysis
-        - Digital Imaging
+        - Digital Image/Video Processing
+        - Digital Photography
         - Visual Effects Production
         - Color Science
-        - Video Editing
+        - Video Editing (Da Vinci Resolve)
         - Workflow Automation
   education:
     - degree: B.S. Computer Science
