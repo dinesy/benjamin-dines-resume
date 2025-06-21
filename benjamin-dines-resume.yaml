@@ -101,7 +101,7 @@ resume:
                 - Incorporated Docker into our CI/CD workflow
                 - Developed a workflow for running the entire application in Docker
               - |-
-                Participated in the transition of our in-house Render Queueing software to an Open Source Project (OpenCue):
+                Participated in the transition of our in-house Render Queuing software to an Open Source Project (OpenCue):
               - - Liaised with interested parties regarding usage data and analytics
                 - Participated in an effort to improve lower level hardware optimization at scale
                 - Represented Imageworks on the OpenCue Technical Steering Committee for the Academy Software Foundation
