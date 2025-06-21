@@ -161,7 +161,10 @@ resume:
             Responsibilities:
               - Managed communication between Production Services, Production, and Systems Engineering departments regarding render farm and storage implementation, allocation, and troubleshooting.
               - Collaborated with Systems Engineering and Software departments regularly on future data storage infrastructure, organization, and usage policies.
+              - Allocated volumes to individual VFX production teams, as well as managing quotas and snapshots, and monitoring/troubleshooting data throughput and latency issues across several hundred TB of high-performance NetApp and Isilon storage filers, which were in constant use by artist pipelines and I/O from tens of thousands of render farm nodes.
+              - Compiled daily, weekly, and monthly usage reports on digital resource usage by production teams (storage, render farm compute, data archiving, artist workstations) for the production finance and systems engineering teams for the purposes of billing.
             Accomplishments:
+              - Developed highly specialized SQL queries to pull daily render farm usage statistics for the purpose of production billing.
               - Developed and maintained python based tools to track render farm processing and storage allocation usage and statistics.
               - Developed department-wide procedures and tools for handling data storage “emergency procedures”
               - Isolated bugs and provided patches for various code libraries integral to the Software department.
