@@ -83,7 +83,7 @@ resume:
               - Project Managed the studio’s monthly “down days” (planned downtime for data center and critical servers)
               - - Partnered with both Engineering Leadership and Digital Production Management department to ensure that scheduling and the scope of work would not interfere with production deliveries and work schedules, leveraging my own first-hand production experience to foresee and prevent potential conflicts.
                 - Scheduled tasks with an eye towards minimizing individual blockers and avoiding “hurry-up-and-wait” time.
-                - Conducted technical onboarding of “VIP” personnel (i.e. Directors, Production Designers, etc.) for Imageworks’ various “work from home” setups, including automating complex workflows for non-technical users.
+              - Conducted technical onboarding of “VIP” personnel (i.e. Directors, Production Designers, etc.) for Imageworks’ various “work from home” setups, including automating complex workflows for non-technical users.
             Other Accomplishments:
               - Developed and utilized a set of scripts and plugins for conducting function level and line level performance profiling of in-house video playback and review application (“Itview”) to streamline identification of performance bottlenecks.
               - Designed and developed a framework for easily automating and self-documenting complex series of linux commands into single word shortcuts for use by non-technical client-side personnel.
@@ -127,7 +127,7 @@ resume:
               - |-
                 Developed and maintained numerous tools and plugins in Python, JavaScript, and csh, specializing in simplifying routine tasks, enabling more effective communication, and providing missing functionality to existing applications. Examples of these tools, now considered essential for production, include:
               - - Integration of the aforementioned Itview software with our in-house production tracking system.
-              - An automated toolset for capturing and presenting performance reference sessions given by the film’s director; by synchronizing in-person video recordings with a real-time screen captures of hand-drawn annotations.
+                - An automated toolset for capturing and presenting performance reference sessions given by the film’s director; by synchronizing in-person video recordings with a real-time screen captures of hand-drawn annotations.
               - Created a data analysis workflow for productions by combining usage statistics from the render farm and network storage, along with our production tracking system, including bidding and billed artist hours.
               - - The resulting correlated analysis was a critical component of the digital resource management projections that I provided throughout the run of production.
                 - The insights also empowered producers and production management to adopt a more data-driven approach to projecting and allocating expenditures, revealing previously hidden “efficiency sinks” across the entire pipeline.
