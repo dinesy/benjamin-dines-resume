@@ -61,7 +61,7 @@ resume:
       start_date: 2005
       end_date: 2024
       positions:
-        - title: Technical Business Relationship Manager
+        - title: Technical Business Relationship Manager (Program Manager)
           start_date: 2019
           end_date: 2024
           details:
@@ -94,7 +94,7 @@ resume:
             Responsibilities:
               - Contributed to the development of our in-house video playback and review application (“Itview”), including fulfilling feature requests, solving bug reports, and Dockerization of the application and the CI/CD pipeline.
               - Participated in the transition of our in-house render queuing software (OpenCue) to open source licensing and release by providing relevant usage data and analytics, and improving lower level hardware optimization at scale.
-        - title: Digital Resource Manager
+        - title: Digital Resource Manager (Technical Production Manager)
           start_date: 2010
           end_date: 2018
           details:
