@@ -129,7 +129,8 @@ resume:
         - title: Sr. Production Services Technician
           start_date: 2005
           end_date: 2007
-          details: ""
+          details:
+            Render wrangler, distributed filesystem management, data I/O, data archiving, workflow automation
     - company: HiDine
       start_date: 2014
       end_date: 2016
@@ -137,6 +138,5 @@ resume:
       positions:
         - title: Software Engineer
           details:
-            Responsibilities:
-              - Part of 4 person full stack development team maintaining web-based dating website using Ruby on Rails.
-              - Part of 3 person full stack development team porting all website functionality to iOS app using Swift and UIKit.
+            - Part of 4 person full stack development team maintaining web-based dating website using Ruby on Rails.
+            - Part of 3 person full stack development team porting all website functionality to iOS app using Swift and UIKit.
