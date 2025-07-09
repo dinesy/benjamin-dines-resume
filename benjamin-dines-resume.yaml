@@ -61,18 +61,19 @@ resume:
       start_date: 2005
       end_date: 2024
       positions:
-        - title: Technical Business Relationship Manager (Program Manager)
+        - title: Program Manager + Systems/Software Engineer
+          sub-title: Technical Business Relationship Manager
           start_date: 2019
           end_date: 2024
           details:
-            Responsibilities (Software):
+            Responsibilities (Software Engineering):
               - Facilitated clear and effective communication and provided well informed technical feedback and problem solving by utilizing extensive hands-on experience with the studio’s digital infrastructure and the digital production teams.
               - Provided guidance as a consultant to the internal application development team for multiple in-house projects, including interpretation of requests and feedback from Production into “Developer Speak”.
               - Ported legacy Python and C++ frameworks to Imageworks’ new open source package management and build automation system (SPK), including Python 2 to 3 conversion and rewriting Makefiles as CMake scripts.
               - Identified and solved performance bottlenecks and rare, corner-case bugs for in-house software applications.
               - Developed solutions for complex emergent technical production issues by employing existing toolsets, while also learning new technologies and experimenting with innovative approaches.
               - Represented Imageworks’ interests in open source “OpenCue” (opencue.io) project as a founding member of its technical steering committee within the Academy Software Foundation (aswf.io).
-            Responsibilities (Hardware):
+            Responsibilities (Systems Engineering):
               - |-
                 Co-developed and maintained the constantly evolving media playback and review systems, including defining standards, and implementing workflows and automation, with regard to production requirements, including:
               - - Hardware performance, color accuracy, media synchronization, configurability, and troubleshooting
@@ -94,7 +95,8 @@ resume:
             Responsibilities:
               - Contributed to the development of our in-house video playback and review application (“Itview”), including fulfilling feature requests, solving bug reports, and Dockerization of the application and the CI/CD pipeline.
               - Participated in the transition of our in-house render queuing software (OpenCue) to open source licensing and release by providing relevant usage data and analytics, and improving lower level hardware optimization at scale.
-        - title: Digital Resource Manager (Technical Production Manager)
+        - title: Technical Production Manager + Tools Developer
+          sub-title: Digital Production Resource Manager
           start_date: 2010
           end_date: 2018
           details:
@@ -120,7 +122,8 @@ resume:
             Accomplishments:
               - |-
                 Academy Award — Technical Achievement (Sci-Tech) for in 2016: I was a contributor on the Imageworks team that submitted and won for our collaborative playback software “Itview”.
-        - title: Resource Specialist
+        - title: Render Farm Resource Manager + Storage Admin + Pipeline Developer
+          sub-title: Resource Specialist
           start_date: 2007
           end_date: 2010
           details:
